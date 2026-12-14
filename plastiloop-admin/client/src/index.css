@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-gray-50 text-gray-800 antialiased; }
+input:focus, select:focus, button:focus-visible { @apply outline-none ring-2 ring-brand-500/40; }
